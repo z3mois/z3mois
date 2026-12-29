@@ -1,7 +1,11 @@
 <h1 align="center">Dmitry Moiseev</h1>
 
 <p align="center">
-  Russian NLP &nbsp;·&nbsp; RAG evaluation &nbsp;·&nbsp; Knowledge graphs<br>
+  <strong>Team Lead</strong> &nbsp;·&nbsp; Russian NLP &nbsp;·&nbsp; RAG evaluation &nbsp;·&nbsp; Knowledge graphs<br>
+  PhD in Economics (in progress) &nbsp;·&nbsp; Road to Kaggle Grandmaster
+</p>
+
+<p align="center">
   <a href="https://www.linkedin.com/in/dmoiseev5/">LinkedIn</a> &nbsp;·&nbsp; <a href="https://huggingface.co/CMCenjoyer">Hugging Face</a> &nbsp;·&nbsp; <a href="https://github.com/z3mois?tab=repositories">Repositories</a>
 </p>
 
